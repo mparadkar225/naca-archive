@@ -70307,8 +70307,8 @@
      ]
     },
     {
-     "symbol": "circle (B)",
-     "glyph": "\u25cb",
+     "symbol": "half-round bottom",
+     "glyph": "\u25e1",
      "n": 2,
      "px": [
       521.0,
@@ -70353,7 +70353,7 @@
      ]
     },
     {
-     "symbol": "circle (C)",
+     "symbol": "circle (B)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70386,7 +70386,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom",
+     "symbol": "half-round bottom (B)",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70397,7 +70397,7 @@
      ]
     },
     {
-     "symbol": "circle (D)",
+     "symbol": "circle (C)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70408,7 +70408,7 @@
      ]
     },
     {
-     "symbol": "circle (E)",
+     "symbol": "circle (D)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70419,7 +70419,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (B)",
+     "symbol": "half-round bottom (C)",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70452,7 +70452,7 @@
      ]
     },
     {
-     "symbol": "circle (F)",
+     "symbol": "circle (E)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70474,7 +70474,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (C)",
+     "symbol": "half-round bottom (D)",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70540,7 +70540,7 @@
      ]
     },
     {
-     "symbol": "circle (G)",
+     "symbol": "circle (F)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70551,7 +70551,7 @@
      ]
     },
     {
-     "symbol": "circle (H)",
+     "symbol": "circle (G)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70562,7 +70562,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (D)",
+     "symbol": "half-round bottom (E)",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70606,7 +70606,7 @@
      ]
     },
     {
-     "symbol": "circle (I)",
+     "symbol": "circle (H)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -123640,18 +123640,18 @@
       2100.0
      ],
      "values": [
-      -100.1697792869269,
-      -92.15619694397274,
-      -84.1426146010186,
-      -76.12903225806444,
-      -68.11544991511029,
-      -60.10186757215614,
-      -20.03395585738538,
-      20.03395585738538,
-      60.10186757215614,
-      100.1697792869269
+      -100.16977928692694,
+      -92.15619694397279,
+      -84.14261460101864,
+      -76.12903225806447,
+      -68.11544991511032,
+      -60.101867572156166,
+      -20.033955857385386,
+      20.033955857385386,
+      60.101867572156166,
+      100.16977928692694
      ],
-     "step": 8.013582342954152,
+     "step": 8.013582342954155,
      "inliers": 2,
      "residual": 0.0042,
      "labels": [
