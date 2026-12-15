@@ -70307,8 +70307,8 @@
      ]
     },
     {
-     "symbol": "half-round bottom",
-     "glyph": "\u25e1",
+     "symbol": "circle (B)",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       521.0,
@@ -70353,7 +70353,7 @@
      ]
     },
     {
-     "symbol": "circle (B)",
+     "symbol": "circle (C)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70386,7 +70386,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (B)",
+     "symbol": "half-round bottom",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70397,7 +70397,7 @@
      ]
     },
     {
-     "symbol": "circle (C)",
+     "symbol": "circle (D)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70408,7 +70408,7 @@
      ]
     },
     {
-     "symbol": "circle (D)",
+     "symbol": "circle (E)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70419,7 +70419,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (C)",
+     "symbol": "half-round bottom (B)",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70452,7 +70452,7 @@
      ]
     },
     {
-     "symbol": "circle (E)",
+     "symbol": "circle (F)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70474,7 +70474,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (D)",
+     "symbol": "half-round bottom (C)",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70540,7 +70540,7 @@
      ]
     },
     {
-     "symbol": "circle (F)",
+     "symbol": "circle (G)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70551,7 +70551,7 @@
      ]
     },
     {
-     "symbol": "circle (G)",
+     "symbol": "circle (H)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -70562,7 +70562,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (E)",
+     "symbol": "half-round bottom (D)",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -70606,7 +70606,7 @@
      ]
     },
     {
-     "symbol": "circle (H)",
+     "symbol": "circle (I)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [

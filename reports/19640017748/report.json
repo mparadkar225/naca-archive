@@ -6596,8 +6596,8 @@
    ],
    "points": [
     {
-     "symbol": "half-round top",
-     "glyph": "\u25e0",
+     "symbol": "circle",
+     "glyph": "\u25cb",
      "n": 5,
      "px": [
       1140.5,

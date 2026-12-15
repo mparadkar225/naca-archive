@@ -7667,8 +7667,8 @@
    ],
    "points": [
     {
-     "symbol": "filled half-round bottom",
-     "glyph": "\u25e1",
+     "symbol": "filled circle",
+     "glyph": "\u25cf",
      "n": 7,
      "px": [
       599.4,
@@ -21036,8 +21036,8 @@
      ]
     },
     {
-     "symbol": "circle with dot",
-     "glyph": "\u25e0",
+     "symbol": "half-round top with dot",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       2268.0,
@@ -21049,7 +21049,7 @@
      ]
     },
     {
-     "symbol": "triangle right with dot",
+     "symbol": "triangle down with dot",
      "glyph": "\u25b7",
      "n": 2,
      "px": [
@@ -21062,7 +21062,7 @@
      ]
     },
     {
-     "symbol": "circle with dot (B)",
+     "symbol": "circle with dot",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -30667,7 +30667,7 @@
    "points": [
     {
      "symbol": "circle with dot",
-     "glyph": "\u25e1",
+     "glyph": "\u25cb",
      "n": 4,
      "px": [
       505.2,
@@ -30742,7 +30742,7 @@
     },
     {
      "symbol": "circle with dot (B)",
-     "glyph": "\u25c7",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       507.2,
@@ -49164,7 +49164,7 @@
      ]
     },
     {
-     "symbol": "half-round top",
+     "symbol": "half-round top with dot",
      "glyph": "\u25e0",
      "n": 2,
      "px": [
@@ -49206,7 +49206,7 @@
      ]
     },
     {
-     "symbol": "circle with dot",
+     "symbol": "circle (C)",
      "glyph": "\u25cb",
      "n": 2,
      "px": [
@@ -49227,7 +49227,7 @@
      ]
     },
     {
-     "symbol": "circle (C)",
+     "symbol": "circle (D)",
      "glyph": "\u25cb",
      "n": 2,
      "px": [
@@ -49299,7 +49299,7 @@
      ]
     },
     {
-     "symbol": "circle (D)",
+     "symbol": "circle (E)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -49316,7 +49316,7 @@
      ]
     },
     {
-     "symbol": "circle with dot (B)",
+     "symbol": "circle with dot",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -49384,7 +49384,7 @@
      ]
     },
     {
-     "symbol": "circle (E)",
+     "symbol": "circle (F)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -62504,7 +62504,7 @@
     },
     {
      "symbol": "circle",
-     "glyph": "\u25e0",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       511.0,
@@ -78920,7 +78920,7 @@
    "points": [
     {
      "symbol": "circle with dot",
-     "glyph": "\u25e1",
+     "glyph": "\u25cb",
      "n": 6,
      "px": [
       559.0,
@@ -78957,7 +78957,7 @@
     },
     {
      "symbol": "circle with dot (B)",
-     "glyph": "\u25e1",
+     "glyph": "\u25cb",
      "n": 4,
      "px": [
       558.9,
@@ -83365,7 +83365,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom",
+     "symbol": "half-round bottom with dot",
      "glyph": "\u25e1",
      "n": 2,
      "px": [
@@ -89679,8 +89679,8 @@
      ]
     },
     {
-     "symbol": "half-round top",
-     "glyph": "\u25e0",
+     "symbol": "circle",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       519.0,
@@ -89722,7 +89722,7 @@
     },
     {
      "symbol": "right triangle \u25e5",
-     "glyph": "\u25e5",
+     "glyph": "\u25c1",
      "n": 2,
      "px": [
       906.0,
@@ -102311,7 +102311,7 @@
      ]
     },
     {
-     "symbol": "half-round top",
+     "symbol": "half-round top with dot",
      "glyph": "\u25e0",
      "n": 2,
      "px": [
@@ -102332,7 +102332,7 @@
      ]
     },
     {
-     "symbol": "circle with dot",
+     "symbol": "circle (B)",
      "glyph": "\u25cb",
      "n": 2,
      "px": [
@@ -102370,7 +102370,7 @@
      ]
     },
     {
-     "symbol": "half-round top (B)",
+     "symbol": "half-round top",
      "glyph": "\u25e0",
      "n": 1,
      "px": [
@@ -117282,7 +117282,7 @@
      ]
     },
     {
-     "symbol": "half-round top",
+     "symbol": "half-round top with dot",
      "glyph": "\u25e0",
      "n": 3,
      "px": [
@@ -117308,7 +117308,7 @@
     },
     {
      "symbol": "circle (B)",
-     "glyph": "\u25e1",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       1801.1,
@@ -117349,7 +117349,7 @@
      ]
     },
     {
-     "symbol": "half-round top (B)",
+     "symbol": "half-round top",
      "glyph": "\u25e0",
      "n": 2,
      "px": [
@@ -117370,7 +117370,7 @@
      ]
     },
     {
-     "symbol": "half-round top with dot",
+     "symbol": "half-round top with dot (B)",
      "glyph": "\u25e0",
      "n": 1,
      "px": [
@@ -125034,7 +125034,7 @@
     },
     {
      "symbol": "circle with dot",
-     "glyph": "\u25c7",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       898.0,

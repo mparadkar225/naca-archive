@@ -24635,8 +24635,8 @@
      ]
     },
     {
-     "symbol": "half-round bottom",
-     "glyph": "\u25e1",
+     "symbol": "circle",
+     "glyph": "\u25cb",
      "n": 2,
      "px": [
       2112.5,
@@ -24656,7 +24656,7 @@
      ]
     },
     {
-     "symbol": "half-round bottom (B)",
+     "symbol": "half-round bottom",
      "glyph": "\u25e1",
      "n": 1,
      "px": [
@@ -77667,8 +77667,8 @@
      ]
     },
     {
-     "symbol": "half-round top",
-     "glyph": "\u25e0",
+     "symbol": "triangle up",
+     "glyph": "\u25b3",
      "n": 2,
      "px": [
       1376.0,
@@ -85204,8 +85204,8 @@
    ],
    "points": [
     {
-     "symbol": "filled circle",
-     "glyph": "\u25e1",
+     "symbol": "filled half-round bottom",
+     "glyph": "\u25cf",
      "n": 2,
      "px": [
       1017.5,
