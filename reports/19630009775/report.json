@@ -41659,7 +41659,7 @@
      ]
     },
     {
-     "symbol": "filled half-round bottom",
+     "symbol": "filled circle",
      "glyph": "\u25cf",
      "n": 2,
      "px": [
@@ -110316,7 +110316,7 @@
    ],
    "points": [
     {
-     "symbol": "square with dot",
+     "symbol": "half-round bottom",
      "glyph": "\u25a1",
      "n": 4,
      "px": [
@@ -110370,8 +110370,8 @@
      ]
     },
     {
-     "symbol": "circle",
-     "glyph": "\u25cb",
+     "symbol": "half-round top",
+     "glyph": "\u25e0",
      "n": 2,
      "px": [
       2094.0,
@@ -110391,7 +110391,7 @@
      ]
     },
     {
-     "symbol": "circle (B)",
+     "symbol": "circle",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -134856,7 +134856,7 @@
    ],
    "points": [
     {
-     "symbol": "circle",
+     "symbol": "circle with dot",
      "glyph": "\u25cb",
      "n": 4,
      "px": [
@@ -189780,8 +189780,8 @@
      ]
     },
     {
-     "symbol": "circle (B)",
-     "glyph": "\u25cb",
+     "symbol": "square",
+     "glyph": "\u25a1",
      "n": 3,
      "px": [
       639.0,
@@ -189830,7 +189830,7 @@
      ]
     },
     {
-     "symbol": "circle (C)",
+     "symbol": "circle (B)",
      "glyph": "\u25cb",
      "n": 2,
      "px": [
@@ -189953,7 +189953,7 @@
      ]
     },
     {
-     "symbol": "square",
+     "symbol": "square (B)",
      "glyph": "\u25a1",
      "n": 1,
      "px": [
@@ -210097,8 +210097,8 @@
      ]
     },
     {
-     "symbol": "circle (C)",
-     "glyph": "\u25cb",
+     "symbol": "diamond (B)",
+     "glyph": "\u25c7",
      "n": 2,
      "px": [
       1590.0,
@@ -210110,7 +210110,7 @@
      ]
     },
     {
-     "symbol": "circle (D)",
+     "symbol": "circle (C)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -210132,7 +210132,7 @@
      ]
     },
     {
-     "symbol": "circle (E)",
+     "symbol": "circle (D)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -210154,7 +210154,7 @@
      ]
     },
     {
-     "symbol": "circle (F)",
+     "symbol": "circle (E)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -210165,7 +210165,7 @@
      ]
     },
     {
-     "symbol": "circle (G)",
+     "symbol": "circle (F)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -210187,7 +210187,7 @@
      ]
     },
     {
-     "symbol": "circle (H)",
+     "symbol": "circle (G)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -210242,7 +210242,7 @@
      ]
     },
     {
-     "symbol": "circle (I)",
+     "symbol": "circle (H)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -216977,8 +216977,8 @@
      ]
     },
     {
-     "symbol": "circle (C)",
-     "glyph": "\u25cb",
+     "symbol": "half-round top",
+     "glyph": "\u25e0",
      "n": 2,
      "px": [
       1080.0,
@@ -217029,7 +217029,7 @@
      ]
     },
     {
-     "symbol": "half-round top",
+     "symbol": "half-round top (B)",
      "glyph": "\u25e0",
      "n": 1,
      "px": [
@@ -217051,7 +217051,7 @@
      ]
     },
     {
-     "symbol": "half-round top (B)",
+     "symbol": "half-round top (C)",
      "glyph": "\u25e0",
      "n": 1,
      "px": [
@@ -217106,7 +217106,7 @@
      ]
     },
     {
-     "symbol": "circle (D)",
+     "symbol": "circle (C)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -217128,7 +217128,7 @@
      ]
     },
     {
-     "symbol": "circle (E)",
+     "symbol": "circle (D)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -224779,8 +224779,8 @@
      ]
     },
     {
-     "symbol": "circle (C)",
-     "glyph": "\u25cb",
+     "symbol": "half-round top",
+     "glyph": "\u25e0",
      "n": 2,
      "px": [
       1568.5,
@@ -224792,7 +224792,7 @@
      ]
     },
     {
-     "symbol": "circle (D)",
+     "symbol": "circle (C)",
      "glyph": "\u25cb",
      "n": 2,
      "px": [
@@ -224818,7 +224818,7 @@
      ]
     },
     {
-     "symbol": "half-round top",
+     "symbol": "half-round top (B)",
      "glyph": "\u25e0",
      "n": 2,
      "px": [
@@ -224831,7 +224831,7 @@
      ]
     },
     {
-     "symbol": "circle (E)",
+     "symbol": "circle (D)",
      "glyph": "\u25cb",
      "n": 2,
      "px": [
@@ -224844,8 +224844,8 @@
      ]
     },
     {
-     "symbol": "circle (F)",
-     "glyph": "\u25cb",
+     "symbol": "half-round top (C)",
+     "glyph": "\u25e0",
      "n": 2,
      "px": [
       1446.5,
@@ -224881,7 +224881,7 @@
      ]
     },
     {
-     "symbol": "circle (G)",
+     "symbol": "circle (E)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -224892,7 +224892,7 @@
      ]
     },
     {
-     "symbol": "circle (H)",
+     "symbol": "circle (F)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -224914,7 +224914,7 @@
      ]
     },
     {
-     "symbol": "circle (I)",
+     "symbol": "circle (G)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -224936,7 +224936,7 @@
      ]
     },
     {
-     "symbol": "half-round top (B)",
+     "symbol": "half-round top (D)",
      "glyph": "\u25e0",
      "n": 1,
      "px": [
@@ -224980,7 +224980,7 @@
      ]
     },
     {
-     "symbol": "circle (J)",
+     "symbol": "circle (H)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -234869,8 +234869,8 @@
      ]
     },
     {
-     "symbol": "circle (E)",
-     "glyph": "\u25cb",
+     "symbol": "diamond (B)",
+     "glyph": "\u25c7",
      "n": 2,
      "px": [
       1295.0,
@@ -234906,7 +234906,7 @@
      ]
     },
     {
-     "symbol": "circle (F)",
+     "symbol": "circle (E)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -234928,7 +234928,7 @@
      ]
     },
     {
-     "symbol": "circle (G)",
+     "symbol": "circle (F)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -234972,7 +234972,7 @@
      ]
     },
     {
-     "symbol": "circle (H)",
+     "symbol": "circle (G)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -235005,7 +235005,7 @@
      ]
     },
     {
-     "symbol": "circle (I)",
+     "symbol": "circle (H)",
      "glyph": "\u25cb",
      "n": 1,
      "px": [
@@ -235016,7 +235016,7 @@
      ]
     },
     {
-     "symbol": "diamond (B)",
+     "symbol": "diamond (C)",
      "glyph": "\u25c7",
      "n": 1,
      "px": [
@@ -239492,8 +239492,8 @@
      ]
     },
     {
-     "symbol": "right triangle \u25e2",
-     "glyph": "\u25e2",
+     "symbol": "triangle left",
+     "glyph": "\u25c1",
      "n": 2,
      "px": [
       1559.5,
@@ -239518,8 +239518,8 @@
      ]
     },
     {
-     "symbol": "triangle up (C)",
-     "glyph": "\u25b3",
+     "symbol": "half-round top",
+     "glyph": "\u25e0",
      "n": 2,
      "px": [
       1003.5,
@@ -239531,7 +239531,7 @@
      ]
     },
     {
-     "symbol": "half-round top",
+     "symbol": "half-round top (B)",
      "glyph": "\u25e0",
      "n": 2,
      "px": [
@@ -239544,7 +239544,7 @@
      ]
     },
     {
-     "symbol": "half-round top (B)",
+     "symbol": "half-round top (C)",
      "glyph": "\u25e0",
      "n": 1,
      "px": [
@@ -239555,7 +239555,7 @@
      ]
     },
     {
-     "symbol": "half-round top (C)",
+     "symbol": "half-round top (D)",
      "glyph": "\u25e0",
      "n": 1,
      "px": [
@@ -244399,8 +244399,8 @@
      ]
     },
     {
-     "symbol": "triangle up",
-     "glyph": "\u25b3",
+     "symbol": "half-round top",
+     "glyph": "\u25e0",
      "n": 3,
      "px": [
       1238.5,

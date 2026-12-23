@@ -77667,8 +77667,8 @@
      ]
     },
     {
-     "symbol": "triangle up",
-     "glyph": "\u25b3",
+     "symbol": "half-round top",
+     "glyph": "\u25e0",
      "n": 2,
      "px": [
       1376.0,
@@ -85204,7 +85204,7 @@
    ],
    "points": [
     {
-     "symbol": "filled half-round bottom",
+     "symbol": "filled circle",
      "glyph": "\u25cf",
      "n": 2,
      "px": [
